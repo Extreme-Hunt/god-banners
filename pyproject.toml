@@ -1,0 +1,28 @@
+[project]
+name = "runescape-banners"
+version = "0.1.0"
+description = "Renders a matching set of RuneScape banners from one template."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["numpy>=2", "opencv-python-headless>=4.10", "scipy>=1.14"]
+
+[project.scripts]
+runescape-banners = "runescape_banners.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "ruff>=0.17.8",
+]
+
+[tool.ruff]
+line-length = 140
+extend-exclude = ["archive"]
+
+[tool.ruff.lint]
+select = ["B", "E", "F", "I", "UP", "W"]
+isort.combine-as-imports = true
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

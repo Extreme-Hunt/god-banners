@@ -1,0 +1,540 @@
+# One entry per banner. The name is used for the symbol (assets/symbols/<name>.png) and the output file.
+# `label` is the name people see, and `group` the gallery page it is on: gods, houses, clans or tribes.
+# Colours are RGB. With `cloth_low` the cloth changes to that colour towards the bottom.
+# `thread_apart` only changes the embroidered style: higher means fewer thread colours (normally 13).
+
+[Amascut]
+label = "Amascut"
+group = "gods"
+cloth = [126, 66, 92]
+wall = [88, 116, 60]
+
+[Apmeken_osrs]
+label = "Apmeken (OSRS)"
+group = "gods"
+cloth = [190, 126, 68]
+wall = [140, 108, 58]
+
+[Apmeken_rs3]
+label = "Apmeken (RS3)"
+group = "gods"
+cloth = [190, 126, 68]
+wall = [140, 108, 58]
+
+[Armadyl]
+label = "Armadyl"
+group = "gods"
+cloth = [114, 150, 103]
+cloth_low = [141, 154, 133]
+wall = [63, 150, 154]
+
+[Bandos]
+label = "Bandos"
+group = "gods"
+cloth = [100, 126, 143]
+cloth_low = [133, 134, 136]
+wall = [86, 104, 41]
+
+[Bik]
+label = "Bik"
+group = "gods"
+cloth = [126, 100, 70]
+wall = [92, 124, 78]
+
+[Birman]
+label = "Birman"
+group = "gods"
+cloth = [44, 58, 104]
+wall = [44, 70, 116]
+
+[Brassica]
+label = "Brassica"
+group = "gods"
+cloth = [142, 170, 92]
+wall = [120, 106, 64]
+
+[Clan_Amlodd]
+label = "Amlodd"
+group = "clans"
+cloth = [44, 52, 84]
+wall = [60, 120, 124]
+
+[Clan_Cadarn_osrs]
+label = "Cadarn (OSRS)"
+group = "clans"
+cloth = [52, 96, 64]
+wall = [60, 120, 124]
+
+[Clan_Cadarn_rs3]
+label = "Cadarn (RS3)"
+group = "clans"
+cloth = [52, 96, 64]
+wall = [60, 120, 124]
+
+[Clan_Crwys]
+label = "Crwys"
+group = "clans"
+cloth = [104, 80, 44]
+wall = [60, 120, 124]
+
+[Clan_Cywir]
+label = "Cywir"
+group = "clans"
+cloth = [82, 72, 66]
+wall = [60, 120, 124]
+
+[Clan_Hefin]
+label = "Hefin"
+group = "clans"
+cloth = [176, 164, 146]
+wall = [60, 120, 124]
+
+[Clan_Iorwerth]
+label = "Iorwerth"
+group = "clans"
+cloth = [116, 52, 50]
+wall = [60, 120, 124]
+
+[Clan_Ithell]
+label = "Ithell"
+group = "clans"
+cloth = [104, 124, 140]
+wall = [60, 120, 124]
+
+[Clan_Meilyr]
+label = "Meilyr"
+group = "clans"
+cloth = [40, 60, 82]
+wall = [60, 120, 124]
+
+[Clan_Trahaearn]
+label = "Trahaearn"
+group = "clans"
+cloth = [104, 50, 82]
+wall = [60, 120, 124]
+
+[Crondis_osrs]
+label = "Crondis (OSRS)"
+group = "gods"
+cloth = [72, 138, 104]
+wall = [66, 116, 100]
+
+[Crondis_rs3]
+label = "Crondis (RS3)"
+group = "gods"
+cloth = [72, 138, 104]
+wall = [66, 116, 100]
+
+[Death]
+label = "Death"
+group = "gods"
+cloth = [54, 56, 66]
+wall = [70, 76, 96]
+
+[Dragonkin]
+label = "Dragonkin"
+group = "gods"
+cloth = [96, 56, 48]
+wall = [92, 82, 74]
+
+[Dragonkin_Aughra]
+label = "Dragonkin (Aughra)"
+group = "gods"
+cloth = [86, 68, 140]
+wall = [124, 44, 86]
+
+[Dragonkin_Dactyl]
+label = "Dragonkin (Dactyl)"
+group = "gods"
+cloth = [52, 106, 90]
+wall = [104, 52, 78]
+
+[Dragonkin_Necrosyrtes]
+label = "Dragonkin (Necrosyrtes)"
+group = "gods"
+cloth = [50, 64, 136]
+wall = [136, 126, 66]
+
+[Dragonkin_Nodon]
+label = "Dragonkin (Nodon)"
+group = "gods"
+cloth = [72, 66, 60]
+wall = [128, 102, 62]
+
+[Dragonkin_compass]
+label = "Dragonkin (compass star)"
+group = "gods"
+cloth = [96, 56, 48]
+wall = [92, 82, 74]
+
+[Elidinis]
+label = "Elidinis"
+group = "gods"
+cloth = [196, 170, 122]
+wall = [66, 130, 140]
+
+[Entity]
+label = "Entity"
+group = "gods"
+cloth = [196, 196, 202]
+cloth_low = [178, 180, 192]
+wall = [48, 104, 106]
+
+[Ful]
+label = "Ful"
+group = "gods"
+cloth = [112, 100, 98]
+wall = [150, 74, 52]
+
+[Gara-Dul]
+label = "Gara-Dul"
+group = "gods"
+cloth = [62, 104, 70]
+wall = [62, 100, 62]
+
+[Godless]
+label = "Godless"
+group = "gods"
+cloth = [188, 154, 58]
+wall = [150, 120, 60]
+
+[Guthix]
+label = "Guthix"
+group = "gods"
+cloth = [112, 134, 82]
+wall = [66, 124, 74]
+
+[HAM_osrs]
+label = "H.A.M. (OSRS)"
+group = "gods"
+cloth = [142, 60, 98]
+wall = [110, 72, 48]
+
+[HAM_rs3]
+label = "H.A.M. (RS3)"
+group = "gods"
+cloth = [104, 20, 90]
+wall = [110, 72, 48]
+
+[Hanalan]
+label = "Hanalan"
+group = "gods"
+cloth = [150, 58, 46]
+wall = [128, 74, 46]
+
+[Het_osrs]
+label = "Het (OSRS)"
+group = "gods"
+cloth = [172, 78, 58]
+wall = [148, 98, 62]
+
+[Het_rs3]
+label = "Het (RS3)"
+group = "gods"
+cloth = [172, 78, 58]
+wall = [148, 98, 62]
+
+[House_Alzeph]
+label = "Alzeph"
+group = "houses"
+cloth = [112, 62, 40]
+wall = [104, 44, 48]
+
+[House_Drakan]
+label = "Drakan"
+group = "houses"
+cloth = [112, 34, 40]
+wall = [104, 44, 48]
+
+[House_Ghrazi]
+label = "Ghrazi"
+group = "houses"
+cloth = [84, 34, 58]
+wall = [104, 44, 48]
+
+[House_Jovkai]
+label = "Jovkai"
+group = "houses"
+cloth = [92, 50, 92]
+wall = [104, 44, 48]
+
+[House_Myrmel]
+label = "Myrmel"
+group = "houses"
+cloth = [46, 58, 92]
+wall = [104, 44, 48]
+
+[House_Pyrah]
+label = "Pyrah"
+group = "houses"
+cloth = [70, 78, 52]
+wall = [104, 44, 48]
+
+[House_Shadum]
+label = "Shadum"
+group = "houses"
+cloth = [56, 52, 62]
+wall = [104, 44, 48]
+
+[House_Vitur]
+label = "Vitur"
+group = "houses"
+cloth = [40, 80, 84]
+wall = [104, 44, 48]
+
+[Icthlarin]
+label = "Icthlarin"
+group = "gods"
+cloth = [82, 84, 132]
+wall = [84, 84, 136]
+
+[Jas]
+label = "Jas"
+group = "gods"
+cloth = [112, 88, 120]
+wall = [118, 96, 128]
+
+[Karamjan_gods]
+label = "Karamjan gods"
+group = "gods"
+cloth = [70, 112, 74]
+wall = [62, 100, 62]
+
+[Kharazi]
+label = "Kharazi"
+group = "gods"
+cloth = [126, 60, 48]
+wall = [62, 100, 62]
+
+[Loarnab]
+label = "Loarnab"
+group = "gods"
+cloth = [92, 74, 112]
+wall = [56, 94, 76]
+
+[Lowerniel_Drakan]
+label = "Lowerniel Drakan"
+group = "gods"
+cloth = [176, 166, 162]
+wall = [104, 44, 48]
+
+[Mah]
+label = "Mah"
+group = "gods"
+cloth = [82, 70, 98]
+wall = [140, 74, 50]
+
+[Marimbo_osrs]
+label = "Marimbo (OSRS)"
+group = "gods"
+cloth = [78, 130, 66]
+wall = [94, 122, 54]
+
+[Marimbo_rs3]
+label = "Marimbo (RS3)"
+group = "gods"
+cloth = [78, 130, 66]
+wall = [94, 122, 54]
+
+[Menaphite_Pantheon]
+label = "Menaphite Pantheon"
+group = "gods"
+cloth = [58, 140, 140]
+wall = [168, 130, 78]
+
+[Queen_of_Ashes]
+label = "Queen of Ashes"
+group = "gods"
+cloth = [66, 50, 54]
+wall = [120, 62, 44]
+
+[Raharni]
+label = "Raharni"
+group = "gods"
+cloth = [62, 62, 84]
+wall = [62, 100, 62]
+
+[Ralos]
+label = "Ralos"
+group = "gods"
+cloth = [206, 146, 72]
+wall = [160, 120, 66]
+thread_apart = 22
+
+[Ranul]
+label = "Ranul"
+group = "gods"
+cloth = [74, 82, 130]
+wall = [78, 84, 124]
+
+[Saradomin]
+label = "Saradomin"
+group = "gods"
+cloth = [38, 120, 159]
+cloth_low = [26, 106, 170]
+wall = [59, 154, 157]
+
+[Scabaras_osrs]
+label = "Scabaras (OSRS)"
+group = "gods"
+cloth = [124, 104, 142]
+wall = [122, 100, 112]
+
+[Scabaras_rs3]
+label = "Scabaras (RS3)"
+group = "gods"
+cloth = [124, 104, 142]
+wall = [122, 100, 112]
+
+[Seren]
+label = "Seren"
+group = "gods"
+cloth = [84, 170, 186]
+wall = [80, 150, 160]
+
+[Shaika]
+label = "Shaika"
+group = "gods"
+cloth = [42, 82, 96]
+wall = [62, 100, 62]
+
+[Skargaroth]
+label = "Skargaroth"
+group = "gods"
+cloth = [104, 80, 62]
+wall = [84, 96, 70]
+
+[Sliske]
+label = "Sliske"
+group = "gods"
+cloth = [128, 102, 98]
+wall = [112, 96, 70]
+
+[Tribe_Dorgeshuun]
+label = "Dorgeshuun"
+group = "tribes"
+cloth = [72, 84, 92]
+wall = [96, 92, 62]
+
+[Tribe_Drogokishuun]
+label = "Drogokishuun"
+group = "tribes"
+cloth = [92, 62, 40]
+wall = [96, 92, 62]
+
+[Tribe_Ekeleshuun]
+label = "Ekeleshuun"
+group = "tribes"
+cloth = [44, 74, 144]
+wall = [96, 92, 62]
+
+[Tribe_Garagorshuun]
+label = "Garagorshuun"
+group = "tribes"
+cloth = [56, 104, 52]
+wall = [96, 92, 62]
+
+[Tribe_Horogothgar]
+label = "Horogothgar"
+group = "tribes"
+cloth = [92, 54, 128]
+wall = [96, 92, 62]
+
+[Tribe_Huzamogaarb]
+label = "Huzamogaarb"
+group = "tribes"
+cloth = [46, 44, 50]
+wall = [96, 92, 62]
+
+[Tribe_Idithuun]
+label = "Idithuun"
+group = "tribes"
+cloth = [176, 92, 126]
+wall = [96, 92, 62]
+
+[Tribe_Narogoshuun]
+label = "Narogoshuun"
+group = "tribes"
+cloth = [184, 98, 34]
+wall = [96, 92, 62]
+
+[Tribe_Rekeshuun]
+label = "Rekeshuun"
+group = "tribes"
+cloth = [36, 128, 128]
+wall = [96, 92, 62]
+
+[Tribe_Saragorgak]
+label = "Saragorgak"
+group = "tribes"
+cloth = [196, 192, 184]
+wall = [96, 92, 62]
+
+[Tribe_Thorobshuun]
+label = "Thorobshuun"
+group = "tribes"
+cloth = [138, 38, 34]
+wall = [96, 92, 62]
+
+[Tribe_Yurkolgokh]
+label = "Yurkolgokh"
+group = "tribes"
+cloth = [196, 166, 50]
+wall = [96, 92, 62]
+
+[Tumeken]
+label = "Tumeken"
+group = "gods"
+cloth = [204, 152, 66]
+wall = [158, 118, 62]
+
+[Tuska]
+label = "Tuska"
+group = "gods"
+cloth = [150, 98, 68]
+wall = [74, 122, 108]
+
+[V]
+label = "V"
+group = "gods"
+cloth = [78, 106, 134]
+wall = [92, 112, 132]
+
+[Void]
+label = "Void"
+group = "gods"
+cloth = [78, 80, 94]
+wall = [56, 62, 104]
+
+[Wen]
+label = "Wen"
+group = "gods"
+cloth = [78, 98, 140]
+wall = [78, 120, 160]
+
+[Xeric]
+label = "Xeric"
+group = "gods"
+cloth = [112, 98, 92]
+wall = [84, 110, 72]
+
+[Zamorak]
+label = "Zamorak"
+group = "gods"
+cloth = [145, 82, 63]
+cloth_low = [125, 72, 66]
+wall = [156, 120, 62]
+
+[Zaros_osrs]
+label = "Zaros (OSRS)"
+group = "gods"
+cloth = [120, 107, 137]
+cloth_low = [139, 136, 136]
+wall = [88, 51, 101]
+
+[Zaros_rs3]
+label = "Zaros (RS3)"
+group = "gods"
+cloth = [120, 107, 137]
+cloth_low = [139, 136, 136]
+wall = [88, 51, 101]
